@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+:root
+{
+    --blue: #0a84ff;
+    --blue-dark: #0066cc;
+    --blue-light: #cfe6ff;
+    --navy: #0b4a7d;
+    --bg: #fcfaf9;
+    --border: #d9d9d9;
+    --text-soft: #5b7a96;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    font-family: "Poppins", sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+    line-height: 1.5;
+}
+
+a
+{
+    text-decoration: none;
+    color: inherit;
+}
+
+.btn-outline
+{
+    display: inline;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid var(--blue);
+    color: var(--blue);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-outline:hover
+{
+    background: var(--blue);
+    color: #fff;
+}
+
+.primary-btn
+{
+    background: var(--blue);
+    color: var(--bg);
+    border: 2px solid var(--blue);
+    box-shadow: 0 8px 22px rgba(8, 124, 240, 0.18);
+}
+
+.primary-btn:hover
+{
+    background: var(--bg);
+    color: var(--blue);
+    border-color: var(--blue);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(8, 124, 240, 0.3);
+}
+
+.secondary-btn
+{
+    background:transparent;
+    color: var(--blue);
+    border: 2px solid var(--blue);
+}
+
+.secondary-btn:hover
+{
+    background: var(--blue);
+    color: var(--bg);
+    transform: translateY(-4px);
+}
+
+.primary-btn i
+{
+    transition: transform 0.3s ease;
+}
+
+.primary-btn:hover i
+{
+    transform: translateX(5px)
+}
+
+.hero-btn:focus-visible
+{
+    outline: 3px solid #80bfff;
+    outline-offset: 4px;
+}
+
+
+
