@@ -1,0 +1,39 @@
+.navbar
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 48px;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgb(227, 224, 224);
+}
+
+.logo img
+{
+    height: 50px;
+    display: block;
+}
+
+.nav-links a 
+{
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: background 0.2s;
+}
+
+.nav-links a:hover
+{
+    background: #eef6ff;
+}
+
+.nav-links a.active
+{
+    background: var(--blue-light);
+    color: var(--blue);
+}
+
